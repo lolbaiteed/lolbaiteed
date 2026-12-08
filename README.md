@@ -1,7 +1,3 @@
-# Hi, I'm a developer 👋
-
-Full-stack developer from Kazakhstan. I build web applications with Vue and Nuxt, backends with Fastify and Express, and enjoy exploring lower-level concepts like load balancers, runtimes and web frameworks.
-
 🥈 **2nd place — WorldSkills Zhetysu 2025, Web Development**
 
 ## Development Environment
